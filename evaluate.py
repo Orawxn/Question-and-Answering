@@ -1,6 +1,6 @@
 """
 สคริปต์สำหรับเปรียบเทียบโมเดล Base vs Fine-tuned
-โดยใช้เมตริก F1 Score, Exact Match (EM), BLEU, ROUGE, BERTScore
+โดยใช้เมตริก F1 Score, Exact Match (EM)
 """
 
 import os
